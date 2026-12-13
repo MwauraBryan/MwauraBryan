@@ -52,11 +52,11 @@ I'm particularly interested in backend engineering, API design, database archite
 
 ## 📊 GitHub Activity
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Loboo34&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MwauraBryan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Loboo34&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MwauraBryan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 ---
